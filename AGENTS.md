@@ -8,7 +8,7 @@ Meat Bag play is the README and the in-game how-to. This file is the cheat.
 
 Skips the controller gate, auto-starts, paints **CLANKER MODE**. A plugged-in pad still wins. No flag → pad required, keyboard does nothing.
 
-Code: [`js/input/clanker.js`](js/input/clanker.js). Rule: [`.cursor/rules/clanker.mdc`](.cursor/rules/clanker.mdc).
+Code: [`js/input/clanker.js`](js/input/clanker.js). Rule: [`.cursor/rules/clanker-debug-interface.mdc`](.cursor/rules/clanker-debug-interface.mdc).
 
 ## Sticks
 
